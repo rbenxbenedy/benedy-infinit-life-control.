@@ -1,0 +1,27 @@
+BENEDY INFINIT LIFE CONTROL — PACOTE PWA
+
+Conteúdo:
+- index.html: aplicação existente, preservada
+- manifest.webmanifest: identidade e configuração de instalação
+- sw.js: cache offline
+- icons/: ícones 192x192 e 512x512
+
+PUBLICAÇÃO:
+1. Cria um repositório GitHub chamado benedy-infinit-life-control (público).
+2. Envia para a raiz do repositório TODOS os ficheiros e a pasta icons.
+3. No GitHub, abre Settings > Pages.
+4. Em Build and deployment, escolhe Deploy from a branch.
+5. Seleciona a branch main e a pasta /(root), depois Save.
+6. Aguarda a publicação. O endereço será:
+   https://TEU-UTILIZADOR.github.io/benedy-infinit-life-control/
+
+INSTALAÇÃO:
+1. Abre o endereço publicado no Chrome Android.
+2. Usa o menu ⋮ > Instalar aplicação (ou Adicionar ao ecrã inicial).
+3. Abre uma vez com internet para carregar os ficheiros e cache.
+4. Depois, a aplicação poderá abrir offline.
+
+NOTA:
+É uma PWA (aplicação web instalável), não um APK nativo.
+Os registos continuam guardados localmente no navegador/dispositivo.
+Exporta cópias JSON regularmente. Não limpes os dados do Chrome sem fazer backup.
